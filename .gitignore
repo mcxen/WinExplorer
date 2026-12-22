@@ -21,3 +21,5 @@ coverage.txt
 dist/
 /.mygo/
 mygo_windows_*.syso
+
+build/
